@@ -1,7 +1,8 @@
-- 👋 Hi, I’m @soniiix
-- 👀 I’m interested in full stack developement
-- 🎓 I am currently studying the MBA Full Stack Developer program at My Digital School
+- 👋 Hi, I'm Quentin Couzinet
+- 👀 I’m a Full Stack Web Developer
+- 🎓 Currently studying in the MBA Full Stack Developer program at MyDigitalSchool Angers
+- 💼 Working at VGM Global Services (Chaussea Group) on the **Kickers** 🔴🟢 e-commerce platform (Shopify/Liquid, JS & Symfony)
 - ✉️ Contact me on my portfolio: https://cznquentin.vercel.app
 - 👨‍💻 Current projects:
-  - Qoro Digital (https://github.com/qoro-digital). I'm setting up my own digital agency, specializing in website creation. Lauching soon - stay tuned!
-  - PSN Tracker (https://github.com/soniiix/psntracker). A minimalist web app to track and analyze PlayStation trophy progress.
+  - **Qoro Digital** (https://qorodigital.fr | https://github.com/qoro-digital) - My web agency specializing in custom websites, landing pages, and e-commerce stores.
+  - **PSN Tracker** (https://github.com/soniiix/psntracker) - A minimalist web app to track and analyze PlayStation trophy progress.
