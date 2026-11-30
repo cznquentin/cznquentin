@@ -6,3 +6,4 @@
 - 👨‍💻 Current projects:
   - **Qoro Digital** (https://qorodigital.fr | https://github.com/qoro-digital) - My web agency specializing in custom websites, landing pages, and e-commerce stores.
   - **PSN Tracker** (https://github.com/soniiix/psntracker) - A minimalist web app to track and analyze PlayStation trophy progress.
+  - **Picks**: Visual Wishlist Organiser - A mobile app for create visual shopping whishlists. [IN PROGRESS]
